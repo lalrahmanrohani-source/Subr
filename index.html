@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#10151b">
+  <meta name="description" content="LAL RAHMAN BATTLE - offline mobile survival shooter">
+  <title>LAL RAHMAN BATTLE</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main id="app">
+    <canvas id="game" aria-label="LAL RAHMAN BATTLE game"></canvas>
+
+    <section id="home" class="screen">
+      <div class="brand-mark">LRB</div>
+      <p class="eyebrow">SURVIVAL • ACTION • BATTLE</p>
+      <h1>LAL RAHMAN<br><span>BATTLE</span></h1>
+      <p class="tagline">ONE SURVIVOR. ONE BATTLEFIELD.</p>
+      <div class="home-actions">
+        <button id="playBtn" class="primary">PLAY BATTLE</button>
+        <button id="installBtn" class="secondary" hidden>INSTALL GAME</button>
+        <button id="howBtn" class="ghost">HOW TO PLAY</button>
+      </div>
+      <p class="small-note">Offline-ready • Mobile friendly</p>
+    </section>
+
+    <section id="hud" class="hud hidden">
+      <div class="hud-top">
+        <div class="stat"><small>HEALTH</small><b id="healthText">100</b><div class="bar"><i id="healthBar"></i></div></div>
+        <div class="stat"><small>AMMO</small><b id="ammoText">30 / 120</b></div>
+        <div class="stat"><small>ELIMINATIONS</small><b id="killsText">0</b></div>
+      </div>
+      <div class="hud-bottom">
+        <div class="zone-label" id="zoneText">SAFE ZONE</div>
+        <button id="reloadBtn" class="round-btn">↻<small>RELOAD</small></button>
+      </div>
+      <div id="touchControls">
+        <div id="stickArea"><div id="stick"></div></div>
+        <button id="fireBtn" aria-label="Fire">FIRE</button>
+      </div>
+    </section>
+
+    <section id="pause" class="screen hidden compact">
+      <h2>PAUSED</h2>
+      <button id="resumeBtn" class="primary">RESUME</button>
+      <button id="quitBtn" class="secondary">MAIN MENU</button>
+    </section>
+
+    <section id="end" class="screen hidden compact">
+      <p class="eyebrow">BATTLE REPORT</p>
+      <h2 id="endTitle">BATTLE OVER</h2>
+      <p id="endStats"></p>
+      <button id="againBtn" class="primary">PLAY AGAIN</button>
+      <button id="menuBtn" class="secondary">MAIN MENU</button>
+    </section>
+
+    <section id="help" class="screen hidden compact">
+      <h2>HOW TO PLAY</h2>
+      <p>Move with the left joystick. Aim toward enemies and tap FIRE. Collect supply crates for ammunition and health. Stay inside the safe zone.</p>
+      <p class="help-tip">Desktop: WASD / arrow keys to move, mouse to aim, click to fire, R to reload, Esc to pause.</p>
+      <button id="closeHelp" class="primary">GOT IT</button>
+    </section>
+    <button id="pauseBtn" class="pause-button hidden" aria-label="Pause">Ⅱ</button>
+  </main>
+  <script src="./game.js"></script>
+</body>
+</html>
